@@ -1,5 +1,5 @@
 {
-    "version": "1.2.3",
+    "version": "1.2.4",
     "description": "A modern lightweight database client built with Wails and React.",
     "homepage": "https://github.com/Syngnat/GoNavi",
     "license": "Apache-2.0",
@@ -9,12 +9,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Syngnat/GoNavi/releases/download/v1.2.3/GoNavi-1.2.3-Windows-Amd64-Portable.exe#/GoNavi.exe",
-            "hash": "b155cdca0327298af49a5f0d7170c0293f829dd9503393ee83fffcf77ba9f64b"
+            "url": "https://github.com/Syngnat/GoNavi/releases/download/v1.2.4/GoNavi-1.2.4-Windows-Amd64-Portable.exe#/GoNavi.exe",
+            "hash": "07198e5c8ad69c80c29ce70b2efcf56e70a81a45ebe32cf8e94459404d802e53"
         },
         "arm64": {
-            "url": "https://github.com/Syngnat/GoNavi/releases/download/v1.2.3/GoNavi-1.2.3-Windows-Arm64-Portable.exe#/GoNavi.exe",
-            "hash": "db9c788498c693daac1ff465d766478651d6b38e91d7bdbff8d65bd09b4be7b3"
+            "url": "https://github.com/Syngnat/GoNavi/releases/download/v1.2.4/GoNavi-1.2.4-Windows-Arm64-Portable.exe#/GoNavi.exe",
+            "hash": "fcb53b55fac704c84dd66ef28768345416f246f8e720a62112cae941bb39ca21"
         }
     },
     "shortcuts": [
