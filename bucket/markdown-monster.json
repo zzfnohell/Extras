@@ -1,5 +1,5 @@
 {
-    "version": "4.8",
+    "version": "4.8.4",
     "description": "Markdown editing and weblog publishing tool",
     "homepage": "https://markdownmonster.west-wind.com",
     "license": {
@@ -7,7 +7,7 @@
         "url": "https://markdownmonster.west-wind.com/purchase.aspx#License"
     },
     "url": "https://github.com/RickStrahl/MarkdownMonsterReleases/raw/master/CurrentRelease/MarkdownMonsterPortable.zip",
-    "hash": "5282b509f4ccfb2eb07570eccba52095dc713e956352930754cc72d48f5d9845",
+    "hash": "69b4367c6a81e159bf4c45d63f744a4da828d857824736622cd6b9d3ce328bc7",
     "bin": "mmcli.exe",
     "shortcuts": [
         [
