@@ -1,5 +1,5 @@
 {
-    "version": "2.8.2",
+    "version": "2.8.3",
     "description": "(1MB Tiny) Freeware Image & Animation Viewer for Windows",
     "homepage": "https://www.nyam.pe.kr/dev/imagine/",
     "license": {
@@ -9,8 +9,8 @@
     "pre_install": "if (!(Test-Path \"$persist_dir\\Imagine.ini\")) { New-Item \"$dir\\Imagine.ini\" | Out-Null }",
     "architecture": {
         "64bit": {
-            "url": "https://www.nyam.pe.kr/dev/imagine/download.php?arch=x64&unicode=1&full=0&setup=0&version=2.8.2#/dl.zip",
-            "hash": "499a1a4a3284569fbdcf14a360d59f48d6f5846dc465c0b37f7adb03316909ad",
+            "url": "https://www.nyam.pe.kr/dev/imagine/download.php?arch=x64&unicode=1&full=0&setup=0&version=2.8.3#/dl.zip",
+            "hash": "f8d0532a67db4f7d145adcc8995a37ec88388baaa24380766eeb760001b6cac7",
             "bin": [
                 "Imagine64.exe",
                 [
@@ -26,8 +26,8 @@
             ]
         },
         "32bit": {
-            "url": "https://www.nyam.pe.kr/dev/imagine/download.php?arch=x86&unicode=1&full=0&setup=0&version=2.8.2#/dl.zip",
-            "hash": "d07c40b192b87f57b9454ae96291b01156a6025dcf74f0b8d004eda697fedaed",
+            "url": "https://www.nyam.pe.kr/dev/imagine/download.php?arch=x86&unicode=1&full=0&setup=0&version=2.8.3#/dl.zip",
+            "hash": "acab37d56b0c295b1e66897cc41048b3bac7c36026355729c8eeb76d0e2779b6",
             "bin": "Imagine.exe",
             "shortcuts": [
                 [
@@ -37,8 +37,8 @@
             ]
         },
         "arm64": {
-            "url": "https://www.nyam.pe.kr/dev/imagine/download.php?arch=arm64&unicode=1&full=0&setup=0&version=2.8.2#/dl.zip",
-            "hash": "cd0b8e34dd85978e99904419558737432ff5c7155c25676645c72265f8e50185",
+            "url": "https://www.nyam.pe.kr/dev/imagine/download.php?arch=arm64&unicode=1&full=0&setup=0&version=2.8.3#/dl.zip",
+            "hash": "3688de18338ddbb9deb836591883c3d78337639d49b9d5786e91c78c8bc8388b",
             "bin": [
                 "ImagineA64.exe",
                 [
