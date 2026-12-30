@@ -1,26 +1,26 @@
 {
-    "version": "0.6.0",
+    "version": "0.6.1",
     "description": "A hardware-accelerated GPU terminal emulator focusing to run in desktops and browsers",
     "homepage": "https://github.com/raphamorim/rio",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/raphamorim/rio/releases/download/v0.6.0/Rio-portable-x86_64.exe#/rio.exe",
+                "https://github.com/raphamorim/rio/releases/download/v0.6.1/Rio-portable-x86_64.exe#/rio.exe",
                 "https://raw.githubusercontent.com/raphamorim/rio/main/misc/windows/rio.ico"
             ],
             "hash": [
-                "dfc226878dc1f61ced8f8e4a8d06af51b0f6236ceee23723cf7c8ab0bbfea466",
+                "80e5a7f2cf0ec3ef0ca36a4daa4dbedb706fa36726af0385caafd9196461488d",
                 "df14ea18ec6cf01cc7709d4de0e14cfa0366b54fbbbee5e936be16db28b929cb"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/raphamorim/rio/releases/download/v0.6.0/Rio-portable-aarch64.exe#/rio.exe",
+                "https://github.com/raphamorim/rio/releases/download/v0.6.1/Rio-portable-aarch64.exe#/rio.exe",
                 "https://raw.githubusercontent.com/raphamorim/rio/main/misc/windows/rio.ico"
             ],
             "hash": [
-                "e551b08b77a0076412c75e311ef7ed160d05801f91b5b50d3f4518984c88d4d4",
+                "4e108961766ad2b7e6f0ab08c670c73bbf94373d9d938688e943cddf18fe363b",
                 "df14ea18ec6cf01cc7709d4de0e14cfa0366b54fbbbee5e936be16db28b929cb"
             ]
         }
